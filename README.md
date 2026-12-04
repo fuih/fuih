@@ -1,18 +1,7 @@
 <h1 align="center">Welcome to my GitHub profile</h1>
 
 <p align="center">
-  <a href="https://github.com/fuih">
-    <img src="https://readme-typing-svg.demolab.com?size=30&duration=3000&color=FF0000&center=true&vCenter=true&lines=fuih;Systems+%26+Security+Dev;Rust+%26+Tauri+Developer;MCP+%26+Tooling+Builder;Reverse+Engineering;Flutter+%26+Full-Stack+Dev" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/fuih?tab=followers">
-    <img src="https://custom-icon-badges.demolab.com/github/followers/fuih?label=Follow%20me&color=red&logo=follow&logoColor=white" alt="Follow" />
-  </a>
-  <a href="https://github.com/fuih?tab=stars">
-    <img src="https://custom-icon-badges.demolab.com/github/stars/fuih?label=Stars&color=green&logo=star&logoColor=white" alt="Stars" />
-  </a>
+  Cybersecurity student and developer working across security tooling, systems software, native apps, web platforms, and reverse engineering.
 </p>
 
 <h2 align="center">Projects</h2>
@@ -87,10 +76,8 @@
   <img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000.svg?logo=vercel&logoColor=white" />
 </p>
 
-<h2 align="center">GitHub Stats</h2>
+<h2 align="center">Top Languages</h2>
 
 <p align="center">
-  <img alt="fuih's GitHub Stats" src="https://github-readme-stats-fast.vercel.app/api?username=fuih&show_icons=true&theme=github_dark&hide_border=true" />
-  <br />
   <img alt="fuih's Top Languages" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=fuih&theme=github_dark&hide_border=true&langs_count=8" />
 </p>
